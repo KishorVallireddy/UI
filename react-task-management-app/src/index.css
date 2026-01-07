@@ -1,0 +1,31 @@
+/* Toast box */
+.Toastify__toast {
+  border-radius: 8px;
+  font-size: 14px;
+  padding: 12px 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Success */
+.Toastify__toast--success {
+  background-color: #16a34a;
+  color: #ffffff;
+}
+
+/* Error */
+.Toastify__toast--error {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+/* Warning */
+.Toastify__toast--warning {
+  background-color: #f59e0b;
+  color: #ffffff;
+}
+
+/* Info */
+.Toastify__toast--info {
+  background-color: #2563eb;
+  color: #ffffff;
+}
